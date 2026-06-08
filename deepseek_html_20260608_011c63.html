@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Brew on Wheels | Kopi Keliling Jakarta</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(135deg, #3E2723 0%, #4E342E 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+            box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.02);
+        }
+        .menu-card {
+            transition: transform 0.2s;
+        }
+        .menu-card:hover {
+            transform: scale(1.02);
+        }
+        .nav-link {
+            transition: color 0.2s;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-5 py-3 flex justify-between items-center flex-wrap">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-motorcycle text-2xl text-amber-700"></i>
+                <span class="font-bold text-xl text-gray-800">Brew on <span class="text-amber-700">Wheels</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="nav-link hover:text-amber-700">Beranda</a>
+                <a href="#about" class="nav-link hover:text-amber-700">Tentang</a>
+                <a href="#menu" class="nav-link hover:text-amber-700">Menu</a>
+                <a href="#location" class="nav-link hover:text-amber-700">Lokasi</a>
+                <a href="#contact" class="nav-link hover:text-amber-700">Kontak</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-btn" class="text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-5 pb-4 flex flex-col space-y-3 font-medium border-t">
+            <a href="#home" class="py-2 hover:text-amber-700">Beranda</a>
+            <a href="#about" class="py-2 hover:text-amber-700">Tentang</a>
+            <a href="#menu" class="py-2 hover:text-amber-700">Menu</a>
+            <a href="#location" class="py-2 hover:text-amber-700">Lokasi</a>
+            <a href="#contact" class="py-2 hover:text-amber-700">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION (HOME) -->
+    <section id="home" class="hero-bg text-white py-20 md:py-28">
+        <div class="container mx-auto px-5 text-center">
+            <i class="fas fa-coffee text-5xl mb-4 text-amber-300"></i>
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Kopi Berkualitas <br> Langsung Dari Roda</h1>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto opacity-90">Espreso, Latte, dan Signature Brew on Wheels — setiap pagi di kawasan perkantoran Jakarta Selatan.</p>
+            <div class="mt-8 flex flex-wrap justify-center gap-4">
+                <a href="#menu" class="bg-amber-600 hover:bg-amber-700 px-6 py-3 rounded-full font-semibold transition">Lihat Menu →</a>
+                <a href="#location" class="bg-transparent border border-white hover:bg-white hover:text-gray-800 px-6 py-3 rounded-full font-semibold transition">Lokasi Hari Ini</a>
+            </div>
+            <div class="mt-12 flex justify-center gap-8 text-sm md:text-base">
+                <div><i class="fas fa-stopwatch mr-1"></i> Saji Cepat < 3 menit</div>
+                <div><i class="fas fa-seedling mr-1"></i> Biji pilihan fair trade</div>
+                <div><i class="fas fa-mug-hot mr-1"></i> Harga kantong karyawan</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT / VISI MISI -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-5">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Tentang <span class="text-amber-700">Brew on Wheels</span></h2>
+                <div class="w-24 h-1 bg-amber-600 mx-auto mt-3 rounded-full"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Kopi keliling modern yang lahir untuk pekerja kantoran yang butuh semangat tanpa harus ke coffee shop mahal.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-3">Visi Kami</h3>
+                    <p class="text-gray-700 mb-6">Menjadi penyedia kopi keliling terbesar dan terpercaya di kawasan perkantoran Jakarta, yang dikenal akan kecepatan, kualitas, dan kemudahan.</p>
+                    <h3 class="text-2xl font-semibold mb-3">Misi</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li><i class="fas fa-check-circle text-amber-600 mr-2"></i> Menyajikan kopi berkualitas biji pilihan secara konsisten</li>
+                        <li><i class="fas fa-check-circle text-amber-600 mr-2"></i> Memberikan pelayanan cepat & ramah</li>
+                        <li><i class="fas fa-check-circle text-amber-600 mr-2"></i> Bisnis ramah lingkungan (tanpa sedotan plastik, kemasan daur ulang)</li>
+                        <li><i class="fas fa-check-circle text-amber-600 mr-2"></i> Teknologi pemesanan digital untuk efisiensi</li>
+                        <li><i class="fas fa-check-circle text-amber-600 mr-2"></i> Perluas jangkauan ke 5 kawasan perkantoran dalam 2 tahun</li>
+                    </ul>
+                </div>
+                <div class="bg-amber-50 p-6 rounded-2xl shadow-lg">
+                    <div class="flex items-center gap-4 mb-4">
+                        <i class="fas fa-truck-fast text-4xl text-amber-700"></i>
+                        <div>
+                            <h4 class="font-bold text-xl">Mulai operasional</h4>
+                            <p class="text-gray-600">Setiap Senin-Jumat | 07.00 - 15.00</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">Dengan modal awal Rp52 juta dan konsep hemat biaya, kami menawarkan kopi setara kafe hanya dengan harga Rp12.000 - Rp25.000. Didukung barista profesional dan mesin portable 12V.</p>
+                    <div class="mt-4 grid grid-cols-3 gap-2 text-center text-sm">
+                        <div class="bg-white p-2 rounded shadow-sm"><span class="font-bold">80+</span><br>Gelas/hari</div>
+                        <div class="bg-white p-2 rounded shadow-sm"><span class="font-bold">5 menit</span><br>Antrian tercepat</div>
+                        <div class="bg-white p-2 rounded shadow-sm"><span class="font-bold">100%</span><br>Kopi Arabika</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section id="menu" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-5">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold">Menu <span class="text-amber-700">Spesial</span></h2>
+                <p class="text-gray-600 mt-2">Signature Brew on Wheels, semuanya tersedia panas atau dingin.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Espresso Based -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden menu-card">
+                    <div class="bg-amber-800 p-3 text-white font-semibold">Espresso Based</div>
+                    <ul class="p-5 divide-y">
+                        <li class="flex justify-between py-2"><span>Americano</span><span class="font-bold">Rp15.000</span></li>
+                        <li class="flex justify-between py-2"><span>Latte</span><span class="font-bold">Rp18.000</span></li>
+                        <li class="flex justify-between py-2"><span>Cappuccino</span><span class="font-bold">Rp18.000</span></li>
+                        <li class="flex justify-between py-2"><span>Caramel Macchiato</span><span class="font-bold">Rp22.000</span></li>
+                    </ul>
+                </div>
+                <!-- Signature Series -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden menu-card">
+                    <div class="bg-amber-800 p-3 text-white font-semibold">Signature Series</div>
+                    <ul class="p-5 divide-y">
+                        <li class="flex justify-between py-2"><span>Kopi Susu Gula Aren</span><span class="font-bold">Rp20.000</span></li>
+                        <li class="flex justify-between py-2"><span>Kopi Kelapa Muda</span><span class="font-bold">Rp22.000</span></li>
+                        <li class="flex justify-between py-2"><span>Vietnam Drip + Susu</span><span class="font-bold">Rp21.000</span></li>
+                    </ul>
+                </div>
+                <!-- Non Coffee & Snacks -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden menu-card">
+                    <div class="bg-amber-800 p-3 text-white font-semibold">Non-Kopi & Snack</div>
+                    <ul class="p-5 divide-y">
+                        <li class="flex justify-between py-2"><span>Cokelat Panas</span><span class="font-bold">Rp15.000</span></li>
+                        <li class="flex justify-between py-2"><span>Teh Tarik</span><span class="font-bold">Rp12.000</span></li>
+                        <li class="flex justify-between py-2"><span>Lemon Mint Tea</span><span class="font-bold">Rp14.000</span></li>
+                        <li class="flex justify-between py-2"><span>Pisang Cokelat / Croissant Mini</span><span class="font-bold">Rp10.000</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-8 text-sm text-gray-500">
+                <i class="fas fa-tag"></i> Diskon 20% untuk pre-order sebelum jam 08.00 via WhatsApp
+            </div>
+        </div>
+    </section>
+
+    <!-- LOKASI ROTASI (jadwal) -->
+    <section id="location" class="py-16 bg-white">
+        <div class="container mx-auto px-5">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold">Lokasi <span class="text-amber-700">Rotasi Mingguan</span></h2>
+                <p class="text-gray-500">Setiap hari kita berpindah agar dekat dengan kamu.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-amber-50 p-5 rounded-xl text-center shadow-sm">
+                    <i class="fas fa-building text-3xl text-amber-700 mb-2"></i>
+                    <h3 class="font-bold text-xl">Senin & Rabu</h3>
+                    <p class="text-gray-700">SCBD - Tokopedia Tower</p>
+                    <span class="text-sm text-gray-500">07.00 - 15.00</span>
+                </div>
+                <div class="bg-amber-50 p-5 rounded-xl text-center shadow-sm">
+                    <i class="fas fa-city text-3xl text-amber-700 mb-2"></i>
+                    <h3 class="font-bold text-xl">Selasa & Kamis</h3>
+                    <p class="text-gray-700">Mega Kuningan (Depan Menara Batavia)</p>
+                    <span class="text-sm text-gray-500">07.00 - 15.00</span>
+                </div>
+                <div class="bg-amber-50 p-5 rounded-xl text-center shadow-sm">
+                    <i class="fas fa-road text-3xl text-amber-700 mb-2"></i>
+                    <h3 class="font-bold text-xl">Jumat</h3>
+                    <p class="text-gray-700">Gatot Subroto (Pertigaan Karet)</p>
+                    <span class="text-sm text-gray-500">07.00 - 15.00</span>
+                </div>
+            </div>
+            <div class="mt-8 bg-gray-800 text-white p-5 rounded-2xl text-center">
+                <i class="fas fa-map-marker-alt text-amber-400 mr-2"></i> Live location setiap pagi di Instagram Stories <span class="font-bold">@brewonwheels.jkt</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK & PRE-ORDER -->
+    <section id="contact" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-5">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-bold">Pesan <span class="text-amber-700">Sekarang</span></h2>
+                <p>Pre-order untuk menghindari antrian & dapatkan diskon spesial</p>
+            </div>
+            <div class="flex flex-col md:flex-row gap-8 justify-center items-start">
+                <div class="bg-white p-6 rounded-2xl shadow-md w-full md:w-1/2">
+                    <h3 class="text-xl font-bold mb-4"><i class="fab fa-whatsapp text-green-500 mr-2"></i> Pesan via WhatsApp</h3>
+                    <p class="text-gray-600 mb-3">Klik tombol di bawah untuk order langsung (Minimal 30 menit sebelum ambil)</p>
+                    <a href="https://wa.me/6287844295500?text=Halo%20Brew%20on%20Wheels%2C%20saya%20mau%20pre-order%20kopi" target="_blank" class="inline-block bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-full font-semibold transition"><i class="fab fa-whatsapp mr-2"></i> Chat Order</a>
+                    <div class="mt-4 text-sm">Atau hub: +62 878-4429-5500</div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-md w-full md:w-1/2">
+                    <h3 class="text-xl font-bold mb-4"><i class="fas fa-envelope"></i> Hubungi Kami</h3>
+                    <p class="mb-2"><i class="fab fa-instagram text-pink-500 mr-2"></i> IG: @brewonwheels.jkt</p>
+                    <p class="mb-2"><i class="fas fa-globe"></i> Email: hello@brewonwheels.com</p>
+                    <p><i class="fas fa-clock"></i> Jam Operasional: Senin-Jumat, 07:00 - 15:00</p>
+                    <div class="mt-4 flex space-x-4">
+                        <a href="#" class="text-gray-600 hover:text-amber-700 text-2xl"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-amber-700 text-2xl"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-amber-700 text-2xl"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFO TAMBAHAN (Proyeksi / Keunggulan) -->
+    <section class="py-12 bg-amber-50">
+        <div class="container mx-auto px-5 text-center">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div><i class="fas fa-chart-line text-3xl text-amber-700 mb-2 block"></i><span class="font-bold">Laba bersih tahun pertama</span><br>Rp131 Juta</div>
+                <div><i class="fas fa-recycle text-3xl text-amber-700 mb-2 block"></i><span class="font-bold">Ramah Lingkungan</span><br>Kemasan compostable</div>
+                <div><i class="fas fa-mobile-alt text-3xl text-amber-700 mb-2 block"></i><span class="font-bold">Program Loyalty</span><br>Beli 10 gratis 1</div>
+                <div><i class="fas fa-hand-holding-usd text-3xl text-amber-700 mb-2 block"></i><span class="font-bold">Payback period</span><br>± 5 bulan</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-5 text-center">
+            <p class="mb-2">&copy; 2026 Brew on Wheels - Kopi Keliling Jakarta</p>
+            <p class="text-sm text-gray-400">Robbianshar Aulia 5554240120</p>
+            <p class="text-sm text-gray-400">Ujian Akhir Semester Manajemen Strategi Syariah | business plan Brew on Wheels</p>
+        </div>
+    </footer>
+
+    <!-- mobile menu toggle script -->
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        // smooth scrolling untuk anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                    if(mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
